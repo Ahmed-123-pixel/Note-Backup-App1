@@ -1,0 +1,62 @@
+
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notes Backup App"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#008577"
+        android:gravity="center"
+        android:padding="15dp"/>
+
+    <EditText
+        android:id="@+id/etNotes"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:hint="Write your notes here..."
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:padding="12dp"
+        android:background="#EEEEEE"/>
+
+    <Button
+        android:id="@+id/btnBackup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back up now"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnDaily"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable Daily Backup"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Backup Status: Waiting"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:padding="20dp"
+        android:layout_marginTop="20dp"/>
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Backup Dashboard"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>
